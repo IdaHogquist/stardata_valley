@@ -9,7 +9,7 @@ In the game’s virtual town, there are villagers you can befriend. The fastest 
 - 💛 **Liked gift** → +45 friendship  
 - 💔 **Hated gift** → –40 friendship  
 
-You can read all of this on the [Stardew Valley Wiki](https://stardewvalleywiki.com/Friendship), but I wasn’t a big fan of how the preferences were displayed there.  
+You can read all of this on the [Stardew Valley Wiki](https://stardewvalleywiki.com/List_of_All_Gifts), but I wasn’t a big fan of how the preferences were displayed there.
 So I built my own structured dataset — focusing only on the six bachelors (priorities, ok?).
 
 ---
@@ -21,6 +21,7 @@ This repo includes:
 - `villagers.csv` – Villager IDs, names, and birthdays  
 - `items.csv` – Item IDs, item names, categories, and gift tags (e.g. Universal Like)  
 - `gift_preferences.csv` – Mapping between villager and item, with the gift preference (Love / Like / Neutral / Dislike / Hate)
+- `queries.sql` – A collection of example queries with comments and insights
 
 ---
 
@@ -58,3 +59,4 @@ Since the Stardew Valley gift preference page on the wiki always confused me, it
 ## 📈 Next Steps
 
 Further analysis to later build visual story telling dashboards using Power BI.
+
