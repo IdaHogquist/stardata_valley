@@ -21,7 +21,7 @@ This repo includes:
 - `villagers.csv` – Villager IDs, names, and birthdays  
 - `items.csv` – Item IDs, item names, categories, and gift tags (e.g. Universal Like)  
 - `gift_preferences.csv` – Mapping between villager and item, with the gift preference (Love / Like / Neutral / Dislike / Hate)
-- `queries.sql` – A collection of example queries with comments and insights
+- `queries.sql` – A collection of example queries with comments
 
 ---
 
@@ -59,4 +59,5 @@ Since the Stardew Valley gift preference page on the wiki always confused me, it
 ## 📈 Next Steps
 
 Further analysis to later build visual story telling dashboards using Power BI.
+
 
