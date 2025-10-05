@@ -1,0 +1,501 @@
+item_id,item_name,category,gift_tag
+1,Duck Egg,Animal Product,N/A
+2,Duck Feather,Animal Product,Universal Neutral
+3,Egg,Animal Product,N/A
+4,Goat Milk,Animal Product,N/A
+5,Golden Egg,Animal Product,N/A
+6,Milk,Animal Product,N/A
+7,Ostrich Egg,Animal Product,N/A
+8,Rabbit's Foot,Animal Product,Universal Love
+9,Roe,Animal Product,Universal Neutral
+10,Truffle,Animal Product,Universal Neutral
+11,Void Egg,Animal Product,Universal Dislike
+12,Wool,Animal Product,Universal Neutral
+13,Amphibian Fossil,Artifact,Universal Dislike
+14,Anchor,Artifact,Universal Dislike
+15,Ancient Doll,Artifact,Universal Dislike
+16,Ancient Drum,Artifact,Universal Dislike
+17,Ancient Seed,Artifact,Universal Dislike
+18,Ancient Sword,Artifact,Universal Dislike
+19,Arrowhead,Artifact,Universal Dislike
+20,Artifact Trove,Artifact,Universal Hate
+21,Bone Flute,Artifact,Universal Dislike
+22,Chewing Stick,Artifact,Universal Dislike
+23,Chicken Statue,Artifact,Universal Dislike
+24,Chipped Amphora,Artifact,Universal Dislike
+25,Dinosaur Egg,Artifact,Universal Dislike
+26,Dried Starfish,Artifact,Universal Dislike
+27,Dwarf Gadget,Artifact,Universal Dislike
+28,Dwarf Scroll I,Artifact,Universal Dislike
+29,Dwarf Scroll II,Artifact,Universal Dislike
+30,Dwarf Scroll III,Artifact,Universal Dislike
+31,Dwarf Scroll IV,Artifact,Universal Dislike
+32,Dwarvish Helm,Artifact,Universal Dislike
+33,Elvish Jewelry,Artifact,Universal Dislike
+34,Glass Shards,Artifact,Universal Dislike
+35,Golden Coconut,Artifact,Universal Hate
+36,Golden Mask,Artifact,Universal Dislike
+37,Golden Relic,Artifact,Universal Dislike
+38,Nautilus Fossil,Artifact,Universal Dislike
+39,Ornamental Fan,Artifact,Universal Dislike
+40,Palm Fossil,Artifact,Universal Dislike
+41,Prehistoric Handaxe,Artifact,Universal Dislike
+42,Prehistoric Rib,Artifact,Universal Dislike
+43,Prehistoric Scapula,Artifact,Universal Dislike
+44,Prehistoric Skull,Artifact,Universal Dislike
+45,Prehistoric Tibia,Artifact,Universal Dislike
+46,Prehistoric Tool,Artifact,Universal Dislike
+47,Prehistoric Vertebra,Artifact,Universal Dislike
+48,Rare Disc,Artifact,Universal Dislike
+49,Rusty Cog,Artifact,Universal Dislike
+50,Rusty Spoon,Artifact,Universal Dislike
+51,Rusty Spur,Artifact,Universal Dislike
+52,Skeletal Hand,Artifact,Universal Dislike
+53,Skeletal Tail,Artifact,Universal Dislike
+54,Strange Doll (green),Artifact,Universal Dislike
+55,Strange Doll (yellow),Artifact,Universal Dislike
+56,Trilobite,Artifact,Universal Dislike
+57,Aged Roe,Artisan Good,Universal Like
+58,Beer,Artisan Good,Universal Like
+59,Butterfly Powder,Artisan Good,Universal Hate
+60,Caviar,Artisan Good,Universal Like
+61,Cheese,Artisan Good,Universal Like
+62,Cloth,Artisan Good,Universal Like
+63,Coffee,Artisan Good,Universal Like
+64,Dinosaur Mayonnaise,Artisan Good,Universal Like
+65,Dried Fruit,Artisan Good,Universal Like
+66,Dried Mushrooms,Artisan Good,Universal Like
+67,Duck Mayonnaise,Artisan Good,Universal Like
+68,Fairy Dust,Artisan Good,Universal Hate
+69,Goat Cheese,Artisan Good,Universal Like
+70,Green Tea,Artisan Good,Universal Like
+71,Honey,Artisan Good,Universal Like
+72,Maple Syrup,Artisan Good,Universal Like
+73,Mayonnaise,Artisan Good,Universal Like
+74,Mystic Syrup,Artisan Good,Universal Neutral
+75,Oak Resin,Artisan Good,Universal Dislike
+76,Oil,Artisan Good,Universal Dislike
+77,Pale Ale,Artisan Good,Universal Like
+78,Pickles,Artisan Good,Universal Like
+79,Pine Tar,Artisan Good,Universal Dislike
+80,Raisins,Artisan Good,Universal Like
+81,Smoked Fish,Artisan Good,Universal Like
+82,Truffle Oil,Artisan Good,Universal Like
+83,Void Mayonnaise,Artisan Good,Universal Hate
+84,Wine,Artisan Good,Universal Like
+85,Bait,Bait,Universal Hate
+86,Challenge Bait,Bait,Universal Hate
+87,Deluxe Bait,Bait,Universal Hate
+88,Magic Bait,Bait,Universal Hate
+89,Magnet,Bait,Universal Hate
+90,Targeted Bait,Bait,Universal Hate
+91,Wild Bait,Bait,Universal Hate
+92,Bomb,Bomb,Universal Dislike
+93,Cherry Bomb,Bomb,Universal Dislike
+94,Mega Bomb,Bomb,Universal Dislike
+95,Animal Catalogue,Book,Universal Neutral
+96,Bait And Bobber,Book,Universal Neutral
+97,Book of Mysteries,Book,Universal Neutral
+98,Book Of Stars,Book,Universal Neutral
+99,Combat Quarterly,Book,Universal Neutral
+100,Dwarvish Safety Manual,Book,Universal Neutral
+101,Friendship 101,Book,Universal Neutral
+102,Horse: The Book,Book,Universal Neutral
+103,"Jack Be Nimble, Jack Be Thick",Book,Universal Neutral
+104,Jewels Of The Sea,Book,Universal Neutral
+105,Mapping Cave Systems,Book,Universal Neutral
+106,Mining Monthly,Book,Universal Neutral
+107,Monster Compendium,Book,Universal Neutral
+108,Ol' Slitherlegs,Book,Universal Neutral
+109,Price Catalogue,Book,Universal Dislike
+110,Queen Of Sauce Cookbook,Book,Universal Neutral
+111,Stardew Valley Almanac,Book,Universal Neutral
+112,The Alleyway Buffet,Book,Universal Neutral
+113,The Art O' Crabbing,Book,Universal Neutral
+114,The Diamond Hunter,Book,Universal Neutral
+115,Treasure Appraisal Guide,Book,Universal Neutral
+116,Way Of The Wind pt. 1,Book,Universal Neutral
+117,Way Of The Wind pt. 2,Book,Universal Neutral
+118,Ways Of The Wild,Book,Universal Neutral
+119,Woodcutter's Weekly,Book,Universal Neutral
+120,Woody's Secret,Book,Universal Neutral
+121,Algae Soup,Cooked Dish,Universal Like
+122,Artichoke Dip,Cooked Dish,Universal Like
+123,Autumn's Bounty,Cooked Dish,Universal Like
+124,Baked Fish,Cooked Dish,Universal Like
+125,Banana Pudding,Cooked Dish,Universal Like
+126,Bean Hotpot,Cooked Dish,Universal Like
+127,Blackberry Cobbler,Cooked Dish,Universal Like
+128,Blueberry Tart,Cooked Dish,Universal Like
+129,Bread,Cooked Dish,Universal Neutral
+130,Bruschetta,Cooked Dish,Universal Like
+131,Carp Surprise,Cooked Dish,Universal Like
+132,Cheese Cauliflower,Cooked Dish,Universal Like
+133,Chocolate Cake,Cooked Dish,Universal Like
+134,Chowder,Cooked Dish,Universal Like
+135,Coleslaw,Cooked Dish,Universal Like
+136,Complete Breakfast,Cooked Dish,Universal Like
+137,Cookie,Cooked Dish,Universal Like
+138,Crab Cakes,Cooked Dish,Universal Like
+139,Cranberry Candy,Cooked Dish,Universal Like
+140,Cranberry Sauce,Cooked Dish,Universal Like
+141,Crispy Bass,Cooked Dish,Universal Like
+142,Dish O' The Sea,Cooked Dish,Universal Like
+143,Eggplant Parmesan,Cooked Dish,Universal Like
+144,Escargot,Cooked Dish,Universal Like
+145,Farmer's Lunch,Cooked Dish,Universal Like
+146,Fiddlehead Risotto,Cooked Dish,Universal Like
+147,Fish Stew,Cooked Dish,Universal Like
+148,Fish Taco,Cooked Dish,Universal Like
+149,Fried Calamari,Cooked Dish,Universal Like
+150,Fried Eel,Cooked Dish,Universal Like
+151,Fried Egg,Cooked Dish,Universal Neutral
+152,Fried Mushroom,Cooked Dish,Universal Like
+153,Fruit Salad,Cooked Dish,Universal Like
+154,Ginger Ale,Cooked Dish,Universal Like
+155,Glazed Yams,Cooked Dish,Universal Like
+156,Hashbrowns,Cooked Dish,Universal Like
+157,Ice Cream,Cooked Dish,Universal Like
+158,Lobster Bisque,Cooked Dish,Universal Like
+159,Lucky Lunch,Cooked Dish,Universal Like
+160,Maki Roll,Cooked Dish,Universal Like
+161,Mango Sticky Rice,Cooked Dish,Universal Like
+162,Maple Bar,Cooked Dish,Universal Like
+163,Miner's Treat,Cooked Dish,Universal Like
+164,Moss Soup,Cooked Dish,Universal Like
+165,Omelet,Cooked Dish,Universal Like
+166,Pale Broth,Cooked Dish,Universal Like
+167,Pancakes,Cooked Dish,Universal Like
+168,Parsnip Soup,Cooked Dish,Universal Like
+169,Pepper Poppers,Cooked Dish,Universal Like
+170,Pink Cake,Cooked Dish,Universal Like
+171,Pizza,Cooked Dish,Universal Like
+172,Plum Pudding,Cooked Dish,Universal Like
+173,Poi,Cooked Dish,Universal Like
+174,Poppyseed Muffin,Cooked Dish,Universal Like
+175,Pumpkin Pie,Cooked Dish,Universal Like
+176,Pumpkin Soup,Cooked Dish,Universal Like
+177,Radish Salad,Cooked Dish,Universal Like
+178,Red Plate,Cooked Dish,Universal Like
+179,Rhubarb Pie,Cooked Dish,Universal Like
+180,Rice Pudding,Cooked Dish,Universal Like
+181,Roasted Hazelnuts,Cooked Dish,Universal Like
+182,Roots Platter,Cooked Dish,Universal Like
+183,Salad,Cooked Dish,Universal Like
+184,Salmon Dinner,Cooked Dish,Universal Like
+185,Sashimi,Cooked Dish,Universal Like
+186,Seafoam Pudding,Cooked Dish,Universal Hate
+187,Shrimp Cocktail,Cooked Dish,Universal Like
+188,Spaghetti,Cooked Dish,Universal Like
+189,Spicy Eel,Cooked Dish,Universal Like
+190,Squid Ink Ravioli,Cooked Dish,Universal Like
+191,Stir Fry,Cooked Dish,Universal Like
+192,Strange Bun,Cooked Dish,Universal Hate
+193,Stuffing,Cooked Dish,Universal Like
+194,Super Meal,Cooked Dish,Universal Like
+195,Survival Burger,Cooked Dish,Universal Like
+196,Tom Kha Soup,Cooked Dish,Universal Like
+197,Tortilla,Cooked Dish,Universal Like
+198,Triple Shot Espresso,Cooked Dish,Universal Like
+199,Tropical Curry,Cooked Dish,Universal Like
+200,Trout Soup,Cooked Dish,Universal Like
+201,Vegetable Medley,Cooked Dish,Universal Like
+202,Bug Steak,Craftable Item,Universal Hate
+203,Cookout Kit,Craftable Item,Universal Hate
+204,Field Snack,Craftable Item,Universal Dislike
+205,Jack-O-Lantern,Craftable Item,Universal Dislike
+206,Life Elixir,Craftable Item,Universal Like
+207,Monster Musk,Craftable Item,Universal Hate
+208,Oil of Garlic,Craftable Item,Universal Hate
+209,Hops,Crop,Universal Neutral
+210,Sweet Gem Berry,Crop,Universal Neutral
+211,Tea Leaves,Crop,Universal Neutral
+212,Unmilled Rice,Crop,Universal Dislike
+213,Wheat,Crop,Universal Neutral
+214,Basic Fertilizer,Fertilizer,Universal Dislike
+215,Deluxe Fertilizer,Fertilizer,Universal Dislike
+216,Deluxe Speed-Gro,Fertilizer,Universal Dislike
+217,Hyper Speed-Gro,Fertilizer,Universal Dislike
+218,Quality Fertilizer,Fertilizer,Universal Dislike
+219,Speed-Gro,Fertilizer,Universal Dislike
+220,Tree Fertilizer,Fertilizer,Universal Dislike
+221,Albacore,Fish,Universal Dislike
+222,Anchovy,Fish,Universal Dislike
+223,Angler,Fish,Universal Dislike
+224,Blobfish,Fish,Universal Dislike
+225,Blue Discus,Fish,Universal Dislike
+226,Bream,Fish,Universal Dislike
+227,Bullhead,Fish,Universal Dislike
+228,Carp,Fish,Universal Hate
+229,Catfish,Fish,Universal Dislike
+230,Chub,Fish,Universal Dislike
+231,Clam,Fish,Universal Dislike
+232,Cockle,Fish,Universal Dislike
+233,Crab,Fish,Universal Dislike
+234,Crayfish,Fish,Universal Dislike
+235,Crimsonfish,Fish,Universal Dislike
+236,Dorado,Fish,Universal Dislike
+237,Eel,Fish,Universal Dislike
+238,Flounder,Fish,Universal Dislike
+239,Ghostfish,Fish,Universal Dislike
+240,Glacierfish,Fish,Universal Dislike
+241,Glacierfish Jr.,Fish,Universal Dislike
+242,Goby,Fish,Universal Dislike
+243,Halibut,Fish,Universal Dislike
+244,Herring,Fish,Universal Dislike
+245,Ice Pip,Fish,Universal Dislike
+246,Largemouth Bass,Fish,Universal Dislike
+247,Lava Eel,Fish,Universal Dislike
+248,Legend,Fish,Universal Dislike
+249,Legend II,Fish,Universal Dislike
+250,Lingcod,Fish,Universal Dislike
+251,Lionfish,Fish,Universal Dislike
+252,Lobster,Fish,Universal Dislike
+253,Midnight Carp,Fish,Universal Dislike
+254,Midnight Squid,Fish,Universal Dislike
+255,Ms. Angler,Fish,Universal Dislike
+256,Mussel,Fish,Universal Dislike
+257,Mutant Carp,Fish,Universal Dislike
+258,Octopus,Fish,Universal Dislike
+259,Oyster,Fish,Universal Dislike
+260,Perch,Fish,Universal Dislike
+261,Periwinkle,Fish,Universal Dislike
+262,Pike,Fish,Universal Dislike
+263,Pufferfish,Fish,Universal Dislike
+264,Radioactive Carp,Fish,Universal Dislike
+265,Rainbow Trout,Fish,Universal Dislike
+266,Red Mullet,Fish,Universal Dislike
+267,Red Snapper,Fish,Universal Dislike
+268,Salmon,Fish,Universal Dislike
+269,Sandfish,Fish,Universal Dislike
+270,Sardine,Fish,Universal Dislike
+271,Scorpion Carp,Fish,Universal Dislike
+272,Sea Cucumber,Fish,Universal Dislike
+273,Shad,Fish,Universal Dislike
+274,Shrimp,Fish,Universal Dislike
+275,Slimejack,Fish,Universal Dislike
+276,Smallmouth Bass,Fish,Universal Dislike
+277,Snail,Fish,Universal Hate
+278,Son of Crimsonfish,Fish,Universal Dislike
+279,Spook Fish,Fish,Universal Dislike
+280,Squid,Fish,Universal Dislike
+281,Stingray,Fish,Universal Dislike
+282,Stonefish,Fish,Universal Dislike
+283,Sturgeon,Fish,Universal Dislike
+284,Sunfish,Fish,Universal Dislike
+285,Super Cucumber,Fish,Universal Dislike
+286,Tiger Trout,Fish,Universal Dislike
+287,Tilapia,Fish,Universal Dislike
+288,Tuna,Fish,Universal Dislike
+289,Void Salmon,Fish,Universal Dislike
+290,Walleye,Fish,Universal Dislike
+291,Woodskip,Fish,Universal Dislike
+292,Green Algae,Fishing Drop,Universal Hate
+293,Seaweed,Fishing Drop,Universal Hate
+294,White Algae,Fishing Drop,Universal Hate
+295,Blue Jazz,Flower,Universal Like
+296,Crocus,Flower,Universal Like
+297,Fairy Rose,Flower,Universal Like
+298,Poppy,Flower,Universal Hate
+299,Summer Spangle,Flower,Universal Like
+300,Sunflower,Flower,Universal Like
+301,Sweet Pea,Flower,Universal Like
+302,Tulip,Flower,Universal Like
+303,Cave Carrot,Foraged Good,Universal Dislike
+304,Chanterelle,Foraged Good,N/A
+305,Common Mushroom,Foraged Good,N/A
+306,Coral,Foraged Good,Universal Neutral
+307,Daffodil,Foraged Good,N/A
+308,Dandelion,Foraged Good,N/A
+309,Ginger,Foraged Good,N/A
+310,Hazelnut,Foraged Good,N/A
+311,Holly,Foraged Good,N/A
+312,Leek,Foraged Good,N/A
+313,Magma Cap,Foraged Good,N/A
+314,Morel,Foraged Good,N/A
+315,Nautilus Shell,Foraged Good,Universal Neutral
+316,Purple Mushroom,Foraged Good,N/A
+317,Rainbow Shell,Foraged Good,Universal Like
+318,Red Mushroom,Foraged Good,Universal Hate
+319,Salmonberry,Foraged Good,N/A
+320,Sea Urchin,Foraged Good,Universal Hate
+321,Spring Onion,Foraged Good,Universal Dislike
+322,Wild Horseradish,Foraged Good,N/A
+323,Earth Crystal,Foraged Mineral,Universal Like
+324,Fire Quartz,Foraged Mineral,Universal Like
+325,Frozen Tear,Foraged Mineral,Universal Like
+326,Quartz,Foraged Mineral,N/A
+327,Ancient Fruit,Fruit,N/A
+328,Banana,Fruit,N/A
+329,Blackberry,Fruit,N/A
+330,Blueberry,Fruit,N/A
+331,Cactus Fruit,Fruit,N/A
+332,Coconut,Fruit,N/A
+333,Cranberries,Fruit,N/A
+334,Crystal Fruit,Fruit,N/A
+335,Grape,Fruit,N/A
+336,Hot Pepper,Fruit,N/A
+337,Mango,Fruit,N/A
+338,Melon,Fruit,N/A
+339,Pineapple,Fruit,N/A
+340,Powdermelon,Fruit,N/A
+341,Rhubarb,Fruit,N/A
+342,Spice Berry,Fruit,N/A
+343,Starfruit,Fruit,N/A
+344,Strawberry,Fruit,N/A
+345,Wild Plum,Fruit,N/A
+346,Apple,Fruit Tree Fruit,Universal Like
+347,Apricot,Fruit Tree Fruit,Universal Like
+348,Cherry,Fruit Tree Fruit,Universal Like
+349,Orange,Fruit Tree Fruit,Universal Like
+350,Peach,Fruit Tree Fruit,Universal Like
+351,Pomegranate,Fruit Tree Fruit,Universal Like
+352,Drum Block,Furniture,Universal Hate
+353,Flute Block,Furniture,Universal Hate
+354,Tea Set,Furniture,Universal Dislike
+355,Amethyst,Gem,Universal Like
+356,Aquamarine,Gem,Universal Like
+357,Diamond,Gem,Universal Like
+358,Emerald,Gem,Universal Like
+359,Jade,Gem,Universal Like
+360,Prismatic Shard,Gem,Universal Love
+361,Ruby,Gem,Universal Like
+362,Topaz,Gem,Universal Like
+363,Frozen Geode,Geode,Universal Dislike
+364,Geode,Geode,Universal Dislike
+365,Magma Geode,Geode,Universal Dislike
+366,Omni Geode,Geode,Universal Dislike
+367,Aerinite,Geode Mineral,Universal Dislike
+368,Alamite,Geode Mineral,Universal Dislike
+369,Baryte,Geode Mineral,Universal Dislike
+370,Basalt,Geode Mineral,Universal Dislike
+371,Bixite,Geode Mineral,Universal Dislike
+372,Calcite,Geode Mineral,Universal Dislike
+373,Celestine,Geode Mineral,Universal Dislike
+374,Dolomite,Geode Mineral,Universal Dislike
+375,Esperite,Geode Mineral,Universal Dislike
+376,Fairy Stone,Geode Mineral,Universal Dislike
+377,Fire Opal,Geode Mineral,Universal Dislike
+378,Fluorapatite,Geode Mineral,Universal Dislike
+379,Geminite,Geode Mineral,Universal Dislike
+380,Ghost Crystal,Geode Mineral,Universal Dislike
+381,Granite,Geode Mineral,Universal Dislike
+382,Helvite,Geode Mineral,Universal Dislike
+383,Hematite,Geode Mineral,Universal Dislike
+384,Jagoite,Geode Mineral,Universal Dislike
+385,Jamborite,Geode Mineral,Universal Dislike
+386,Jasper,Geode Mineral,Universal Dislike
+387,Kyanite,Geode Mineral,Universal Dislike
+388,Lemon Stone,Geode Mineral,Universal Dislike
+389,Limestone,Geode Mineral,Universal Dislike
+390,Lunarite,Geode Mineral,Universal Dislike
+391,Malachite,Geode Mineral,Universal Dislike
+392,Marble,Geode Mineral,Universal Dislike
+393,Mudstone,Geode Mineral,Universal Dislike
+394,Nekoite,Geode Mineral,Universal Dislike
+395,Neptunite,Geode Mineral,Universal Dislike
+396,Obsidian,Geode Mineral,Universal Dislike
+397,Ocean Stone,Geode Mineral,Universal Dislike
+398,Opal,Geode Mineral,Universal Dislike
+399,Orpiment,Geode Mineral,Universal Dislike
+400,Petrified Slime,Geode Mineral,Universal Dislike
+401,Pyrite,Geode Mineral,Universal Dislike
+402,Sandstone,Geode Mineral,Universal Dislike
+403,Slate,Geode Mineral,Universal Dislike
+404,Soapstone,Geode Mineral,Universal Dislike
+405,Star Shards,Geode Mineral,Universal Dislike
+406,Thunder Egg,Geode Mineral,Universal Dislike
+407,Tigerseye,Geode Mineral,Universal Dislike
+408,Rice,Ingredient,Universal Dislike
+409,Sugar,Ingredient,Universal Hate
+410,Vinegar,Ingredient,Universal Dislike
+411,Wheat Flour,Ingredient,Universal Dislike
+412,Torch,Lighting,Universal Hate
+413,Journal Scrap,Lore Item,Universal Hate
+414,Secret Note,Lore Item,Universal Hate
+415,Bone Fragment,Misc. Mined/Metal Goods,Universal Dislike
+416,Cinder Shard,Misc. Mined/Metal Goods,Universal Dislike
+417,Coal,Misc. Mined/Metal Goods,Universal Dislike
+418,Copper Bars,Misc. Mined/Metal Goods,Universal Dislike
+419,Gold Bars,Misc. Mined/Metal Goods,Universal Dislike
+420,Gold Ore,Misc. Mined/Metal Goods,Universal Dislike
+421,Iridium Bars,Misc. Mined/Metal Goods,Universal Dislike
+422,Iridium Ore,Misc. Mined/Metal Goods,Universal Dislike
+423,Iron Bars,Misc. Mined/Metal Goods,Universal Dislike
+424,Refined Quartz,Misc. Mined/Metal Goods,Universal Dislike
+425,Bat Wing,Monster Loot,Universal Hate
+426,Bug Meat,Monster Loot,Universal Hate
+427,Dragon Tooth,Monster Loot,Universal Hate
+428,Slime,Monster Loot,Universal Hate
+429,Slime Egg (any color),Monster Loot,Universal Hate
+430,Solar Essence,Monster Loot,Universal Dislike
+431,Squid Ink,Monster Loot,Universal Neutral
+432,Void Essence,Monster Loot,Universal Dislike
+433,Copper Ore,Resource,Universal Hate
+434,Iron Ore,Resource,Universal Hate
+435,Radioactive Bar,Resource,Universal Hate
+436,Radioactive Ore,Resource,Universal Hate
+437,Sap,Resource,Universal Hate
+438,Blue Grass Starter,Seed,Universal Hate
+439,Grass Starter,Seed,Universal Hate
+440,Golden Mystery Box,Special Item,Universal Hate
+441,Golden Pumpkin,Special Item,Universal Love
+442,Hay,Special Item,Universal Hate
+443,Magic Rock Candy,Special Item,Universal Love
+444,Mystery Box,Special Item,Universal Hate
+445,Pearl,Special Item,Universal Love
+446,Piña Colada,Special Item,Universal Like
+447,Stardrop Tea,Special Item,Universal Love
+448,Treasure Chest,Special Item,Universal Like
+449,Golden Bobber,Tackle,Universal Hate
+450,Snow Yam,Tilling,N/A
+451,Winter Root,Tilling,N/A
+452,Crab Pot,Tool,Universal Hate
+453,Golden Tag,Tool,Universal Hate
+454,Tent Kit,Tool,Universal Hate
+455,Broken CD,Trash,Universal Hate
+456,Broken Glasses,Trash,Universal Hate
+457,Driftwood,Trash,Universal Dislike
+458,Joja Cola,Trash,Universal Hate
+459,Rotten Plant,Trash,Universal Hate
+460,Soggy Newspaper,Trash,Universal Hate
+461,Trash,Trash,Universal Hate
+462,Basilisk Paw,Trinket,Universal Dislike
+463,Fairy Box,Trinket,Universal Dislike
+464,Frog Egg,Trinket,Universal Dislike
+465,Golden Spur,Trinket,Universal Dislike
+466,Ice Rod,Trinket,Universal Dislike
+467,Magic Hair Gel,Trinket,Universal Dislike
+468,Magic Quiver,Trinket,Universal Dislike
+469,Parrot Egg,Trinket,Universal Dislike
+470,Error Item,Unknown,Universal Hate
+471,Amaranth,Vegetable,Universal Like
+472,Artichoke,Vegetable,Universal Like
+473,Beet,Vegetable,Universal Like
+474,Bok Choy,Vegetable,Universal Like
+475,Broccoli,Vegetable,Universal Like
+476,Carrot,Vegetable,Universal Like
+477,Cauliflower,Vegetable,Universal Like
+478,Corn,Vegetable,Universal Like
+479,Eggplant,Vegetable,Universal Like
+480,Fiddlehead Fern,Vegetable,Universal Like
+481,Garlic,Vegetable,Universal Like
+482,Green Bean,Vegetable,Universal Like
+483,Kale,Vegetable,Universal Like
+484,Parsnip,Vegetable,Universal Like
+485,Potato,Vegetable,Universal Like
+486,Pumpkin,Vegetable,Universal Like
+487,Radish,Vegetable,Universal Like
+488,Red Cabbage,Vegetable,Universal Like
+489,Summer Squash,Vegetable,Universal Like
+490,Taro Root,Vegetable,Universal Like
+491,Tomato,Vegetable,Universal Like
+492,Yam,Vegetable,Universal Like
+493,Rain Totem,Warp Totem,Universal Hate
+494,Warp Totem: Beach,Warp Totem,Universal Hate
+495,Warp Totem: Desert,Warp Totem,Universal Hate
+496,Warp Totem: Farm,Warp Totem,Universal Hate
+497,Warp Totem: Island,Warp Totem,Universal Hate
+498,Warp Totem: Mountains,Warp Totem,Universal Hate
+499,Explosive Ammo,Weapons,Universal Hate
+500,Clay,Tilling,Universal Dislike
