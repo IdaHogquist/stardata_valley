@@ -46,7 +46,7 @@ SELECT CONCAT('[', item_name, ']') AS beer_name
 FROM items
 WHERE item_name LIKE '%Beer%';
 
--- Discovered that the item was stored as 'Beer  '
+-- Discovered that the item was stored as "Beer  "
 -- Cleaning up trailing spaces from item names
 UPDATE items
 SET item_name = TRIM(item_name);
@@ -80,4 +80,5 @@ FROM
   JOIN villagers v ON gp.npc_id = v.villager_id 
   GROUP BY v.name
 ) AS universal_liked
+
 ORDER BY percentage DESC;
